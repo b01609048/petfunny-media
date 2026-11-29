@@ -59,12 +59,11 @@
 - Analytics check (IG feed, wk1–6): reach 1–2 per post, still too little data to pick a winning format.
 - Captions & Threads text: week7/captions.md (rewritten 11/22 for sharper punchlines at user request; all 11 posts updated in Metricool, times unchanged)
 
-## Week 8 (2026-11-30 ~ 12-06) — dark-humor tone
+## Week 8 (2026-11-30 ~ 12-06) — dark-humor tone; scheduled 11/29 14:51 (4 FB/IG + 7 Threads, all confirmed via getScheduledPosts)
 - 12/01 20:45 POST 2026 年度回顧（關鍵字：破產）(week8/post1_year_review.jpg)
 - 12/03 20:45 POST 客廳命案鑑識報告：衛生紙之死（主人有罪）(week8/post2_tp_case.jpg)
-- 12/05 11:45 REEL 聖誕樹存活實錄：只撐了六天 (week8/reel_xmas_tree.mp4) — IG music: TBD
+- 12/05 11:45 REEL 聖誕樹存活實錄：只撐了六天 (week8/reel_xmas_tree.mp4) — IG music: "Too Much Fun To Quit" by Global Genius (audioId 567822229681461)
 - 12/06 20:45 POST 本月訂閱扣款明細（取消訂閱功能不存在）(week8/post4_subscriptions.jpg)
 - Threads text jokes: 11/30 21:14 月底餘額 vs 貓的耐心；12/02 12:23 冬天被貓狗軟禁在床；12/04 21:33 推掉聚餐拿貓當藉口
 - Analytics check (IG feed, wk1–7): reach 1–2 per post, still too little data to pick a winning format.
 - Captions & Threads text: week8/captions.md
-- Status: NOT yet scheduled
