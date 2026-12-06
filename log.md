@@ -67,3 +67,12 @@
 - Threads text jokes: 11/30 21:14 月底餘額 vs 貓的耐心；12/02 12:23 冬天被貓狗軟禁在床；12/04 21:33 推掉聚餐拿貓當藉口
 - Analytics check (IG feed, wk1–7): reach 1–2 per post, still too little data to pick a winning format.
 - Captions & Threads text: week8/captions.md
+
+## Week 9 (2026-12-07 ~ 12-13) — dark-humor tone; scheduled 12/06 14:51 (4 FB/IG + 7 Threads, all confirmed via getScheduledPosts)
+- 12/08 20:45 POST 求職履歷：狗（應徵看門犬，主人沒有面試權）(week9/post1_dog_resume.jpg)
+- 12/10 20:45 POST 本宅今日菜單：主子套餐 vs 奴才套餐 (week9/post2_menu.jpg)
+- 12/12 11:45 REEL 出門上班 SOP：07:00 被踩醒、08:25 才打卡 (week9/reel_leave_home.mp4) — IG music: "Hurry" by Otis McDonald (audioId 1846384375529818)
+- 12/13 20:45 POST 發票對獎結果（全是寵物店發票，唯一中獎也被吃掉）(week9/post4_receipt_lottery.jpg)
+- Threads text jokes: 12/07 21:14 大雪節氣下貓毛；12/09 12:23 購物 app 首頁推薦全是寵物用品；12/11 21:33 週五晚上收拾殘局沒喝到
+- Analytics check (IG feed, wk1–8): reach 1–2 per post, views 1–5; week 8 year-review card was slightly best (views 5). Still too little data to pick a winning format.
+- Captions & Threads text: week9/captions.md
