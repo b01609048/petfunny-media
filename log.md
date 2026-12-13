@@ -77,10 +77,10 @@
 - Analytics check (IG feed, wk1–8): reach 1–2 per post, views 1–5; week 8 year-review card was slightly best (views 5). Still too little data to pick a winning format.
 - Captions & Threads text: week9/captions.md
 
-## Week 10 (2026-12-14 ~ 12-20) — dark-humor tone
+## Week 10 (2026-12-14 ~ 12-20) — dark-humor tone; scheduled 12/13 14:50 (4 FB/IG + 7 Threads, all confirmed via getScheduledPosts)
 - 12/15 20:45 POST 聖誕交換禮物結算表（我送 $4,370，牠們回送毛球、拖鞋、凌晨叫醒）(week10/post1_gift_exchange.jpg)
 - 12/17 20:45 POST 毛孩群組對話外流：本宅管理委員會，主人被移出群組 (week10/post2_group_chat.jpg)
-- 12/19 11:45 REEL 聖誕全家福拍了 96 張，最後我被裁掉 (week10/reel_family_photo.mp4)
+- 12/19 11:45 REEL 聖誕全家福拍了 96 張，最後我被裁掉 (week10/reel_family_photo.mp4) — IG music: "Bark City (Reels Sound - Listicle)" by POTG (audioId 1015452816583051)
 - 12/20 20:45 POST 2027 新年願望審核（核准率 16.7%）(week10/post4_new_year_wishes.jpg)
 - Threads text jokes: 12/14 21:14 養寵物變準時（卡費、罐罐、崩潰）；12/16 12:23 午休好消息是貓大便成形；12/18 21:33 寵物店消費夠去日本五日遊
 - Analytics check (IG feed, wk1–9): reach 1–2 per post, views 1–5; still too little data to pick a winning format.
