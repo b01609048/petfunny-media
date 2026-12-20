@@ -86,10 +86,10 @@
 - Analytics check (IG feed, wk1–9): reach 1–2 per post, views 1–5; still too little data to pick a winning format.
 - Captions & Threads text: week10/captions.md
 
-## Week 11 (2026-12-21 ~ 12-27) — dark-humor tone
+## Week 11 (2026-12-21 ~ 12-27) — dark-humor tone; scheduled 12/20 14:51 (4 FB/IG + 7 Threads, all confirmed via getScheduledPosts)
 - 12/22 20:45 POST 年底人生進度條（存款 4%，貓毛 100%）(week11/post1_progress_bars.jpg)
 - 12/24 20:45 POST 致聖誕老人的信（代筆：貓，想要一個更有錢的奴才）(week11/post2_santa_letter.jpg)
-- 12/26 11:45 REEL 睡眠 App 報告：躺 7 小時有效睡眠 38 分鐘，建議更換室友 (week11/reel_sleep_report.mp4)
+- 12/26 11:45 REEL 睡眠 App 報告：躺 7 小時有效睡眠 38 分鐘，建議更換室友 (week11/reel_sleep_report.mp4) — IG music: "Nighty Night" by Global Genius (audioId 1331390230709603)
 - 12/27 20:45 POST 本宅 2026 頒獎典禮（主人得最佳臨演獎）(week11/post4_awards.jpg)
 - Threads text jokes: 12/21 21:14 聖誕節在家陪家人（毛球、聖誕襪）；12/23 12:23 年終犒賞購物車；12/25 21:33 聖誕夜找遙控器
 - Analytics check (IG feed, 11/20–12/20): reach 1–2 per post, views 2–5; still too little data to pick a winning format.
